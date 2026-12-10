@@ -1,6 +1,6 @@
 # DREV DS
 
-Digitalt Skogskort for drevprøve på dachshund (NKK 2026–2031). Versjon 3.3.1.
+Digitalt Skogskort for drevprøve på dachshund (NKK 2026–2031). Versjon 3.4.
 
 Adresse: https://schdir70.github.io/drevds/
 
